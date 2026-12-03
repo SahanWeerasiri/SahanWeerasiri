@@ -76,7 +76,7 @@
       <!-- Commits -->
       <rect x="392" y="0" width="182" height="44" rx="6" fill="#111827" stroke="#1f2937"/>
       <text x="404" y="18" font-family="'Courier New', Courier, monospace" font-size="10" fill="#94a3b8">COMMITS (YEAR)</text>
-      <text x="404" y="34" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="bold" fill="#00f5d4">482</text>
+      <text x="404" y="34" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="bold" fill="#00f5d4">481</text>
 
       <!-- PRs -->
       <rect x="588" y="0" width="182" height="44" rx="6" fill="#111827" stroke="#1f2937"/>
