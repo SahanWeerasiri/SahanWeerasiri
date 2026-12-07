@@ -94,7 +94,7 @@
       <!-- Contributed -->
       <rect x="196" y="0" width="182" height="44" rx="6" fill="#111827" stroke="#1f2937"/>
       <text x="208" y="18" font-family="'Courier New', Courier, monospace" font-size="10" fill="#94a3b8">CONTRIBUTED TO</text>
-      <text x="208" y="34" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="bold" fill="#c084fc">30 Repos</text>
+      <text x="208" y="34" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="bold" fill="#c084fc">29 Repos</text>
 
       <!-- Followers -->
       <rect x="392" y="0" width="182" height="44" rx="6" fill="#111827" stroke="#1f2937"/>
